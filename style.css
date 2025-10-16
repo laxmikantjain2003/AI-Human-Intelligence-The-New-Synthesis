@@ -94,3 +94,71 @@ ul li::before { content: '›'; position: absolute; left: 0; top: 0; color: var(
 .controls button:hover { color: var(--accent-color); }
 .controls button svg { width: 32px; height: 32px; fill: currentColor; }
 #slide-counter { font-size: 18px; font-weight: 600; color: var(--primary-text-color); min-width: 60px; text-align: center; }
+
+
+/* ==========================================================================
+   Mobile & Tablet Responsive Styles (UPDATED FONT SIZES)
+   ========================================================================== */
+
+@media (max-width: 768px) {
+
+    /* 1. Stack two-column layouts vertically */
+    .two-col {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    /* 2. ADJUSTED typography for better mobile readability */
+    h1 {
+        font-size: 2.2rem; /* Was 8vmin */
+    }
+    
+    .title-slide h1 {
+        font-size: 2.5rem; /* Was 9vw */
+    }
+    
+    .title-slide h2 {
+        font-size: 1.2rem; /* Was 5vw */
+    }
+    
+    h2 {
+        font-size: 1.5rem; /* Was 6vmin */
+    }
+
+    h3 {
+        font-size: 1.1rem; /* Was 4.5vmin */
+    }
+    
+    p, li {
+        font-size: 0.95rem; /* Was 3.8vmin - This is the most important change for body text */
+        line-height: 1.6;
+    }
+
+    .quote {
+        font-size: 1rem; /* Was 4vmin */
+    }
+    
+    /* 3. Reduce padding to give content more space */
+    .slide {
+        padding: 8vw 5vw;
+    }
+    
+    .slide-content {
+        padding: 1.5rem; /* Switched to rem for consistency */
+    }
+
+    /* 4. Optimize the navigation controls for touch */
+    .controls {
+        bottom: 15px;
+        padding: 8px 15px;
+    }
+
+    .controls button svg {
+        width: 28px;
+        height: 28px;
+    }
+    
+    #slide-counter {
+        font-size: 16px;
+    }
+}
