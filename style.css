@@ -100,7 +100,7 @@ ul li::before { content: '›'; position: absolute; left: 0; top: 0; color: var(
    Mobile & Tablet Responsive Styles (UPDATED FONT SIZES)
    ========================================================================== */
 
-@media (max-width: 768px) {
+@media (max-width: 500px) {
     /* Allow the main body to scroll */
     body {
         overflow-y: auto; 
