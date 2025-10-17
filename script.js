@@ -51,6 +51,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Activate new slide and deactivate old one
         newSlideEl.classList.add('active');
+        setTimeout(() => {newSlideEl.scrollTo(0,0);}, 0);
         oldSlideEl.classList.remove('active');
 
         updateCounter();
